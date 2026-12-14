@@ -2,28 +2,28 @@
 class Ore < Formula
   desc "Coding agent for the terminal"
   homepage "https://github.com/ore-cli/ore"
-  version "1.177.2"
+  version "1.177.3"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/ore-cli/ore/releases/download/ore-v1.177.2/codex-package-aarch64-apple-darwin.tar.gz"
-      sha256 "1673467506899d9de20310e2a18f85c67c51fea221e599bc039c41ad5f38eaa6"
+      url "https://github.com/ore-cli/ore/releases/download/ore-v1.177.3/codex-package-aarch64-apple-darwin.tar.gz"
+      sha256 "bb58dbea0fb31d301087b4f20ade5b3ec718d61bba008b4f8a27341d253db1a4"
     end
     on_intel do
-      url "https://github.com/ore-cli/ore/releases/download/ore-v1.177.2/codex-package-x86_64-apple-darwin.tar.gz"
-      sha256 "99e984b2f456d9386dd3acb0d4d60e37f827c8cbaee538cc327a25c258d17e21"
+      url "https://github.com/ore-cli/ore/releases/download/ore-v1.177.3/codex-package-x86_64-apple-darwin.tar.gz"
+      sha256 "46767022dd6c431c596f2c5b57bf2548c2f469dd02dee56c60f9d8b04ac90263"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ore-cli/ore/releases/download/ore-v1.177.2/codex-package-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "4d49a2e56776dde6ee436a82b775e0c87a634d20823509a9eebd0c583242c86a"
+      url "https://github.com/ore-cli/ore/releases/download/ore-v1.177.3/codex-package-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "30520dff8b0f287665ce25238d324a4f11293631ad9272dc693492793d9f4cb8"
     end
     on_intel do
-      url "https://github.com/ore-cli/ore/releases/download/ore-v1.177.2/codex-package-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "1d3c23f05b3c9c4f1f13a290f6c1bf89ee0505f8a2b7d1d448da1f6a98672f0c"
+      url "https://github.com/ore-cli/ore/releases/download/ore-v1.177.3/codex-package-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "ea38ebd173a652a163dfaeb0ac575c2e10ae47663eeabc07d51a5ec03a1d2f8c"
     end
   end
 
